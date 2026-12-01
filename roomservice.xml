@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <!-- GitHub Remote -->
+    <remote name="senteos" fetch="https://github.com" />
+
+    <!-- Device Tree -->
+    <project path="device/SANTI/sente_OS"
+             name="android_device_android_device_i_know_burger"
+             remote="senteos"
+             revision="main" />
+
+    <!-- Kernel Source -->
+    <project path="kernel/SANTI/sente_OS"
+             name="android_kernel_android_device_i_know_burger"
+             remote="senteos"
+             revision="main" />
+
+    <!-- Vendor Blobs -->
+    <project path="vendor/SANTI/sente_OS"
+             name="proprietary_vendor_android_device_i_know_burger"
+             remote="senteos"
+             revision="main" />
+</manifest>
