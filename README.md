@@ -1,7 +1,7 @@
 # i know hamburger for Santi SenteOS
 
 
-A custom Android ROM built from source for SenteOS (`[codename]`), featuring custom UI overlays, icons, prebuilt apps, and performance optimizations.
+A custom Android ROM built from source for SenteOS ikowhamburger, featuring custom UI overlays, icons, prebuilt apps, and performance optimizations.
 
 ---
 
